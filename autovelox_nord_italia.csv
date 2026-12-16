@@ -1,13 +1,13 @@
 id,region,title,query_used,lat,lng,source_url,first_seen,last_seen
-VEL-0001,emilia-romagna,SS 16 Adriatica AN/,"SS 16 Adriatica AN, Emilia Romagna, Italia",44.785642,11.639275,https://www.poliziadistato.it/statics/62/marche.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0002,emilia-romagna,SS 16 Adriatica PU/,"SS 16 Adriatica PU, Emilia Romagna, Italia",43.953229,12.749135,https://www.poliziadistato.it/statics/62/marche.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0003,liguria,Strada Comunale SC La Spezia SP/,"Strada Comunale SC La Spezia SP, Liguria, Italia",44.140363,9.819191,https://www.poliziadistato.it/statics/36/liguria.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0004,liguria,Strada Statale SS 28 del Colle di Nava IM/,"Strada Statale SS 28 del Colle di Nava IM, Liguria, Italia",44.052366,7.901171,https://www.poliziadistato.it/statics/36/liguria.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0005,lombardia,A A8 NO/,"A A8 NO, Lombardia, Italia",45.524582,9.103967,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0006,piemonte,SP 3 SANT'ALBANO STURA CN/,"SP 3 SANT'ALBANO STURA CN, Piemonte, Italia",44.496392,7.71988,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0007,piemonte,SP 422 di Valle Macra CN/,"SP 422 di Valle Macra CN, Piemonte, Italia",44.473914,7.004672,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0008,piemonte,SP 661 delle Langhe CN/,"SP 661 delle Langhe CN, Piemonte, Italia",44.37539,8.064642,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0009,piemonte,SP SP30 AL/,"SP SP30 AL, Piemonte, Italia",45.125474,8.250947,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0010,piemonte,SS 28 del Colle di Nava CN/,"SS 28 del Colle di Nava CN, Piemonte, Italia",44.122616,7.893567,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0011,piemonte,SS 706 TANGENZIALE DI ASTI AT/,"SS 706 TANGENZIALE DI ASTI AT, Piemonte, Italia",44.959322,8.227184,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
-VEL-0012,piemonte,SS 758 Masserano-Mongrando BI/,"SS 758 Masserano-Mongrando BI, Piemonte, Italia",45.554181,8.14178,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T15:32:01Z
+VEL-0001,emilia-romagna,SS 16 Adriatica AN/,"SS 16 Adriatica AN, Emilia Romagna, Italia",44.785642,11.639275,https://www.poliziadistato.it/statics/62/marche.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0002,emilia-romagna,SS 16 Adriatica PU/,"SS 16 Adriatica PU, Emilia Romagna, Italia",43.953229,12.749135,https://www.poliziadistato.it/statics/62/marche.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0003,liguria,Strada Comunale SC La Spezia SP/,"Strada Comunale SC La Spezia SP, Liguria, Italia",44.140363,9.819191,https://www.poliziadistato.it/statics/36/liguria.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0004,liguria,Strada Statale SS 28 del Colle di Nava IM/,"Strada Statale SS 28 del Colle di Nava IM, Liguria, Italia",44.052366,7.901171,https://www.poliziadistato.it/statics/36/liguria.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0005,lombardia,A A8 NO/,"A A8 NO, Lombardia, Italia",45.524582,9.103967,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0006,piemonte,SP 3 SANT'ALBANO STURA CN/,"SP 3 SANT'ALBANO STURA CN, Piemonte, Italia",44.496392,7.71988,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0007,piemonte,SP 422 di Valle Macra CN/,"SP 422 di Valle Macra CN, Piemonte, Italia",44.473914,7.004672,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0008,piemonte,SP 661 delle Langhe CN/,"SP 661 delle Langhe CN, Piemonte, Italia",44.37539,8.064642,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0009,piemonte,SP SP30 AL/,"SP SP30 AL, Piemonte, Italia",45.125474,8.250947,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0010,piemonte,SS 28 del Colle di Nava CN/,"SS 28 del Colle di Nava CN, Piemonte, Italia",44.122616,7.893567,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0011,piemonte,SS 706 TANGENZIALE DI ASTI AT/,"SS 706 TANGENZIALE DI ASTI AT, Piemonte, Italia",44.959322,8.227184,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
+VEL-0012,piemonte,SS 758 Masserano-Mongrando BI/,"SS 758 Masserano-Mongrando BI, Piemonte, Italia",45.554181,8.14178,https://www.poliziadistato.it/statics/66/piemonte.pdf,2026-12-16T15:32:01Z,2026-12-16T17:00:27Z
