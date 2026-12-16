@@ -1,0 +1,35 @@
+name: Aggiorna CSV Autovelox Nord Italia
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-csv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze
+        run: pip install requests beautifulsoup4 pypdf geopy
+
+      - name: Esegui aggiornamento CSV
+        run: python update_csv_nord_italia.py
+
+      - name: Commit e push se ci sono modifiche
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add autovelox_nord_italia.csv autovelox_nord_italia.json
+          git diff --staged --quiet || git commit -m "Aggiorna CSV autovelox Nord Italia"
+          git push
