@@ -1,47 +1,14 @@
 [
   {
-    "id": "VEL-0003",
-    "region": "liguria",
-    "title": "Autostrada A A7 GE/",
-    "query_used": "Autostrada A A7 GE, Liguria, Italia",
-    "lat": 44.430277,
-    "lng": 8.820008,
-    "source_url": "https://www.poliziadistato.it/statics/48/liguria.pdf",
-    "first_seen": "2026-12-21T16:29:13Z",
-    "last_seen": "2026-12-21T16:29:13Z"
-  },
-  {
-    "id": "VEL-0005",
-    "region": "liguria",
-    "title": "Strada Statale SS 717 di Villanova Albenga SV/",
-    "query_used": "Strada Statale SS 717 di Villanova Albenga SV, Liguria, Italia",
-    "lat": 44.026701,
-    "lng": 8.130594,
-    "source_url": "https://www.poliziadistato.it/statics/48/liguria.pdf",
-    "first_seen": "2026-12-21T16:29:13Z",
-    "last_seen": "2026-12-21T16:29:13Z"
-  },
-  {
-    "id": "VEL-0004",
-    "region": "liguria",
-    "title": "Strada Statale SS 28 del Colle di Nava IM/",
-    "query_used": "Strada Statale SS 28 del Colle di Nava IM, Liguria, Italia",
-    "lat": "44.052366",
-    "lng": "7.901171",
-    "source_url": "https://www.poliziadistato.it/statics/48/liguria.pdf",
-    "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
-  },
-  {
     "id": "VEL-0002",
     "region": "emilia-romagna",
     "title": "SS 16 Adriatica PU/",
     "query_used": "SS 16 Adriatica PU, Emilia Romagna, Italia",
     "lat": "43.953229",
     "lng": "12.749135",
-    "source_url": "https://www.poliziadistato.it/statics/99/marche.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/45/marche.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
     "id": "VEL-0001",
@@ -50,107 +17,118 @@
     "query_used": "SS 16 Adriatica AN, Emilia Romagna, Italia",
     "lat": "44.785642",
     "lng": "11.639275",
-    "source_url": "https://www.poliziadistato.it/statics/99/marche.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/45/marche.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0006",
+    "id": "VEL-0003",
     "region": "lombardia",
     "title": "A A8 NO/",
     "query_used": "A A8 NO, Lombardia, Italia",
     "lat": "45.524582",
     "lng": "9.103967",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0013",
-    "region": "piemonte",
-    "title": "SS 758 Masserano-Mongrando BI/",
-    "query_used": "SS 758 Masserano-Mongrando BI, Piemonte, Italia",
-    "lat": "45.554181",
-    "lng": "8.14178",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
-    "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
-  },
-  {
-    "id": "VEL-0008",
+    "id": "VEL-0005",
     "region": "piemonte",
     "title": "SP 3 SANT'ALBANO STURA CN/",
     "query_used": "SP 3 SANT'ALBANO STURA CN, Piemonte, Italia",
     "lat": "44.496392",
     "lng": "7.71988",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0009",
+    "id": "VEL-0006",
     "region": "piemonte",
     "title": "SP 422 di Valle Macra CN/",
     "query_used": "SP 422 di Valle Macra CN, Piemonte, Italia",
     "lat": "44.473914",
     "lng": "7.004672",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0010",
+    "id": "VEL-0007",
     "region": "piemonte",
     "title": "SP 661 delle Langhe CN/",
     "query_used": "SP 661 delle Langhe CN, Piemonte, Italia",
     "lat": "44.37539",
     "lng": "8.064642",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0007",
+    "id": "VEL-0004",
     "region": "piemonte",
     "title": "Autostrada A 33 Asti-Cuneo CN/",
     "query_used": "Autostrada A 33 Asti-Cuneo CN, Piemonte, Italia",
-    "lat": 44.791863,
-    "lng": 8.128907,
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "lat": "44.791863",
+    "lng": "8.128907",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-21T16:29:13Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
-    "id": "VEL-0012",
+    "id": "VEL-0010",
     "region": "piemonte",
     "title": "SS 706 TANGENZIALE DI ASTI AT/",
     "query_used": "SS 706 TANGENZIALE DI ASTI AT, Piemonte, Italia",
     "lat": "44.959322",
     "lng": "8.227184",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
-  },
-  {
-    "id": "VEL-0014",
-    "region": "piemonte",
-    "title": "Strada Provinciale SP 661 delle Langhe CN/",
-    "query_used": "Strada Provinciale SP 661 delle Langhe CN, Piemonte, Italia",
-    "lat": 44.375702,
-    "lng": 8.066546,
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
-    "first_seen": "2026-12-21T16:29:13Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   },
   {
     "id": "VEL-0011",
+    "region": "piemonte",
+    "title": "SS 758 Masserano-Mongrando BI/",
+    "query_used": "SS 758 Masserano-Mongrando BI, Piemonte, Italia",
+    "lat": "45.554181",
+    "lng": "8.14178",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
+    "first_seen": "2026-12-16T15:32:01Z",
+    "last_seen": "2026-12-28T17:25:43Z"
+  },
+  {
+    "id": "VEL-0008",
+    "region": "piemonte",
+    "title": "SP SP30 AL/",
+    "query_used": "SP SP30 AL, Piemonte, Italia",
+    "lat": 45.125474,
+    "lng": 8.250947,
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
+    "first_seen": "2026-12-28T17:25:43Z",
+    "last_seen": "2026-12-28T17:25:43Z"
+  },
+  {
+    "id": "VEL-0012",
+    "region": "piemonte",
+    "title": "Strada Provinciale SP 661 delle Langhe CN/",
+    "query_used": "Strada Provinciale SP 661 delle Langhe CN, Piemonte, Italia",
+    "lat": "44.375702",
+    "lng": "8.066546",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
+    "first_seen": "2026-12-21T16:29:13Z",
+    "last_seen": "2026-12-28T17:25:43Z"
+  },
+  {
+    "id": "VEL-0009",
     "region": "piemonte",
     "title": "SS 28 del Colle di Nava CN/",
     "query_used": "SS 28 del Colle di Nava CN, Piemonte, Italia",
     "lat": "44.122616",
     "lng": "7.893567",
-    "source_url": "https://www.poliziadistato.it/statics/84/piemonte.pdf",
+    "source_url": "https://www.poliziadistato.it/statics/37/piemonte.pdf",
     "first_seen": "2026-12-16T15:32:01Z",
-    "last_seen": "2026-12-21T16:29:13Z"
+    "last_seen": "2026-12-28T17:25:43Z"
   }
 ]
